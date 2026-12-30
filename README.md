@@ -2,7 +2,7 @@
 
 Central repository for 2027 New Year interactive greeting card folders.
 
-## Directory (34 entries)
+## Directory (37 entries)
 | # | ID | Folder | URL |
 | --- | --- | --- | --- |
 | 00 | main | `/` | https://chungpinglee.github.io/newyear-2027/ |
@@ -39,3 +39,6 @@ Central repository for 2027 New Year interactive greeting card folders.
 | 31 | meiling | `meiling/` | https://chungpinglee.github.io/newyear-2027/meiling/ |
 | 32 | xiaohua | `xiaohua/` | https://chungpinglee.github.io/newyear-2027/xiaohua/ |
 | 33 | fengqiu | `fengqiu/` | https://chungpinglee.github.io/newyear-2027/fengqiu/ |
+| 34 | zhizhan-meixiu | `zhizhan-meixiu/` | https://chungpinglee.github.io/newyear-2027/zhizhan-meixiu/ |
+| 35 | liling | `liling/` | https://chungpinglee.github.io/newyear-2027/liling/ |
+| 36 | zhiying | `zhiying/` | https://chungpinglee.github.io/newyear-2027/zhiying/ |
