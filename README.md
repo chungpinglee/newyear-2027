@@ -2,7 +2,7 @@
 
 Central repository for 2027 New Year interactive greeting card folders.
 
-## Directory (41 entries)
+## Directory (42 entries)
 | # | ID | Folder | URL |
 | --- | --- | --- | --- |
 | 00 | main | `/` | https://chungpinglee.github.io/newyear-2027/ |
@@ -46,3 +46,4 @@ Central repository for 2027 New Year interactive greeting card folders.
 | 38 | yiwen | `yiwen/` | https://chungpinglee.github.io/newyear-2027/yiwen/ |
 | 39 | meigui | `meigui/` | https://chungpinglee.github.io/newyear-2027/meigui/ |
 | 40 | shufen | `shufen/` | https://chungpinglee.github.io/newyear-2027/shufen/ |
+| 41 | qingqian | `qingqian/` | https://chungpinglee.github.io/newyear-2027/qingqian/ |
